@@ -138,6 +138,7 @@ Wire_Spools-Solder_Table/
 │   ├── Step Files/
 │   │   ├── Assemblies/                     # Full rack, with and without hardware
 │   │   │   └── Sub_Assemblies/             # Rod, Spool, Clamp Left, Clamp Right (with hardware)
+│   │   ├── Parts/                          # Every printed part (no hardware)
 │   │   ├── Hardware/
 │   │   │   ├── Bearings/                   # 6801-2RS
 │   │   │   └── Fasteners/                  # Screws, Nuts, Shafts
