@@ -5,6 +5,7 @@
 
 <img src="Pictures/Showcasing/00_Header.png" alt="Wire Spool Rack" width="720"/>
 
+[![Blog Post](https://img.shields.io/badge/Read%20the-Blog%20Post-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://ro-h-bots.blogspot.com/2026/05/the-wire-spools-solder-table.html)
 [![Onshape](https://img.shields.io/badge/Open%20in-Onshape-0A6EB4?style=for-the-badge&logo=onshape&logoColor=white)](https://cad.onshape.com/documents/a504533fb4ec5ae81a549b42/w/660332923f6c110f703f7230/e/e29b238a75b933eb1e1c3b67?renderMode=0&uiState=6b293c64ff3e6c5eb0a68fdc)
 [![Instagram](https://img.shields.io/badge/@ro__h__bots-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ro_h_bots)
 [![MakerWorld](https://img.shields.io/badge/MakerWorld-@RolandThsive-00AE42?style=for-the-badge&logo=bambulab&logoColor=white)](https://makerworld.com/@RolandThsive)
@@ -109,7 +110,7 @@ Print them with the counterbored side down, as oriented in the file. A Bambu 3MF
 
 Every hardware part has its own STEP file in `CAD/Step Files/Hardware/`.
 
-The side plates are modelled solid. `CAD/Step Files/Reference/WSR_Spool_Side_Plate_HoneycombStructure.step` shows the plate as it comes off the printer (honeycomb cut through, 7-wall rim). It is only for reference and the GLB models, so print from the solid plate in `CAD/Printables`.
+The side plates are modelled solid. `CAD/Step Files/Reference/WSR_Spool_Side_Plate_HoneycombStructure.step` shows the plate as it comes off the printer (honeycomb cut through, 7-wall rim). It is only for reference and the GLB models, so print from the solid plate in `CAD/Printables`. `CAD/Step Files/Assemblies/ReferenceAssembly_Wire_Spool_Rack_WithoutHardware.step` is the full rack (no hardware) built with that plate, for reference only.
 
 ---
 
@@ -137,7 +138,8 @@ Wire_Spools-Solder_Table/
 │   │   └── STL Files/
 │   ├── Step Files/
 │   │   ├── Assemblies/                     # Full rack, with and without hardware
-│   │   │   └── Sub_Assemblies/             # Rod, Spool, Clamp Left, Clamp Right (with hardware)
+│   │   │   ├── ReferenceAssembly_...       # Without hardware, honeycomb side plates (reference only)
+│   │   │   └── Sub-Assemblies/             # Rod, Spool, Clamp Left, Clamp Right (all _WithHardware)
 │   │   ├── Parts/                          # Every printed part (no hardware)
 │   │   ├── Hardware/
 │   │   │   ├── Bearings/                   # 6801-2RS
@@ -164,6 +166,7 @@ Wire_Spools-Solder_Table/
 ---
 
 ## Connect With Me
+* **Blog Post:** [The Wire Spools (SOLDER TABLE)](https://ro-h-bots.blogspot.com/2026/05/the-wire-spools-solder-table.html)
 * **Blog:** [ro-h-bots.blogspot.com](https://ro-h-bots.blogspot.com/)
 * **Insta:** [@ro_h_bots](https://www.instagram.com/ro_h_bots)
 * **MakerWorld:** [@RolandThsive](https://makerworld.com/@RolandThsive)
