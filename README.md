@@ -17,7 +17,7 @@
 
 ## Overview
 
-I had a bunch of spare bearings and an 8 mm rod left over from another project, and a pile of flimsy wire spools that were falling apart on my bench. So I turned the leftovers into a replacement: a neat, organised wire-dispensing system for my solder table.
+I had a lot of unbranded bearings in stock from earlier projects. I only use SKF and NTN now, so they were useless to me, and a wire spool holder is about as non-critical as it gets. The screws, nuts and an 8 mm rod were lying around too, so I improvised (that's why it's an 8 mm rod and not a 12 mm one; change it in CAD if you like). The result replaced the flimsy wire spools on my bench with a neat, organised wire-dispensing system for my solder table.
 
 Four printed spools spin on **6801-2RS ball bearings** around a **320 mm stainless rod**. Two clamps hold the whole rack on the edge of the table. A wire guide above the spools keeps every lead standing up, ready to pull, so the wires never tangle or go hunting under the desk.
 
@@ -63,7 +63,7 @@ Four printed spools spin on **6801-2RS ball bearings** around a **320 mm stainle
 
 ## Printing
 
-Every part in `CAD/Printables/` is already oriented for printing. The file names give the quantity you need.
+Every part in `CAD/Printables/` (`STL Files/` and `STEP Files/`) is already oriented for printing. The file names give the quantity you need.
 
 | # | Part | Qty | Colour |
 | :---: | :--- | :---: | :--- |
@@ -100,7 +100,7 @@ Print them with the counterbored side down, as oriented in the file. A Bambu 3MF
 
 | Quantity | Item Description |
 | :---: | :--- |
-| **8x** | 6801-2RS ball bearing *(12 × 21 × 5 mm, carbon steel; NTN with orange seals)* |
+| **8x** | 6801-2RS ball bearing *(12 × 21 × 5 mm, carbon steel)* |
 | **1x** | 8 mm × 320 mm rod, SS304 |
 | **32x** | M2 × 8 mm socket head cap screws, black oxide *(ISO 4762)* |
 | **32x** | M2 hex nuts, SS304 *(ISO 4032)* |
@@ -108,6 +108,8 @@ Print them with the counterbored side down, as oriented in the file. A Bambu 3MF
 | **1x** | Set of 3D printed parts *(found in the `CAD/Printables` folder)* |
 
 Every hardware part has its own STEP file in `CAD/Step Files/Hardware/`.
+
+The side plates are modelled solid. `CAD/Step Files/Reference/WSR_Spool_Side_Plate_HoneycombStructure.step` shows the plate as it comes off the printer (honeycomb cut through, 7-wall rim). It is only for reference and the GLB models, so print from the solid plate in `CAD/Printables`.
 
 ---
 
@@ -130,18 +132,26 @@ Every hardware part has its own STEP file in `CAD/Step Files/Hardware/`.
 ```
 Wire_Spools-Solder_Table/
 ├── CAD/
-│   ├── Printables/                         # Print-oriented STL + STEP, quantity in the name
+│   ├── Printables/                         # Print-oriented, quantity in the file name
+│   │   ├── STEP Files/
+│   │   └── STL Files/
 │   ├── Step Files/
 │   │   ├── Assemblies/                     # Full rack, with and without hardware
 │   │   │   └── Sub_Assemblies/             # Rod, Spool, Clamp Left, Clamp Right (with hardware)
-│   │   └── Hardware/
-│   │       ├── Bearings/                   # 6801-2RS (NTN, orange seals)
-│   │       └── Fasteners/                  # Screws, Nuts, Shafts
+│   │   ├── Hardware/
+│   │   │   ├── Bearings/                   # 6801-2RS
+│   │   │   └── Fasteners/                  # Screws, Nuts, Shafts
+│   │   └── Reference/                      # Side plate as printed (honeycomb), for reference only
 │   ├── Blender Project/
 │   │   └── Full Assembly/                  # Render scene, with a camera for every shot
-│   └── GLTF Model/                         # Web-ready 3D models + model-viewer pages
-│       ├── Full Assembly/
-│       └── Spool Exploded/                 # Animated: explodes and reassembles in a loop
+│   └── GLTF Model/                         # Web-ready 3D models (printed textures) + model-viewer pages
+│       ├── Whole Assembly/
+│       ├── Spool/
+│       ├── Spool Exploded/                 # Animated: explodes and reassembles in a loop
+│       ├── Side Plate As Printed/
+│       ├── Rod/
+│       ├── Clamp Left/
+│       └── Clamp Right/
 ├── Pictures/
 │   ├── Real Pictures of The Wire Spool Rack/
 │   └── Showcasing/                         # Header and renders
