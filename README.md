@@ -31,6 +31,7 @@ Four printed spools spin on **6801-2RS ball bearings** around a **320 mm stainle
 - **Lightweight honeycomb side plates.** The plates are printed with **no top or bottom layers**, so the honeycomb infill becomes the face of the part. It's light, stiff and quick to print.
 - **Wire-end slots.** The rim of every side plate has slots to park the loose end of a wire.
 - **Trap-nut joints.** The side plates bolt to the core with M2 screws into captive nuts, so you can open a spool and rewind it whenever you like.
+- **Locked wire guides.** Each wire guide clips onto a shaft spacer, and an M4 set screw in its collar locks it in place so the slots stay lined up with the spools.
 - **Table clamps.** Knob screws with swivel pads grip the table edge, and an M6 set screw in each clamp arm locks the rod. The left clamp screw is a mirrored, left-hand thread.
 
 ---
@@ -86,6 +87,7 @@ The side plates are modelled solid for simplicity. The honeycomb look comes from
 
 | Setting | Value |
 | :--- | :--- |
+| Nozzle | 0.4 mm |
 | Layer height | 0.20 mm |
 | Wall loops | 7 |
 | Top / bottom shell layers | **0 / 0** |
@@ -105,7 +107,8 @@ Print them with the counterbored side down, as oriented in the file. A Bambu 3MF
 | **1x** | 8 mm × 320 mm rod, SS304 |
 | **32x** | M2 × 8 mm socket head cap screws, black oxide *(ISO 4762)* |
 | **32x** | M2 hex nuts, SS304 *(ISO 4032)* |
-| **2x** | M6 × 10 mm set screws, SS304 *(ISO 4026; they cut their own thread in the Ø5.5 mm hole)* |
+| **2x** | M6 × 10 mm set screws, SS304 *(ISO 4026, for the clamps; they cut their own thread in the Ø5.5 mm hole)* |
+| **2x** | M4 × 6 mm set screws, SS304 *(ISO 4026, for the wire guides; they cut their own thread in the Ø3.6 mm hole)* |
 | **1x** | Set of 3D printed parts *(found in the `CAD/Printables` folder)* |
 
 Every hardware part has its own STEP file in `CAD/Step Files/Hardware/`.
@@ -120,7 +123,7 @@ The side plates are modelled solid. `CAD/Step Files/Reference/WSR_Spool_Side_Pla
 2. **Side plates.** Sit a side plate on each end of the core, so that the core's lip locates in the plate's recess. Fasten each plate with four M2 × 8 screws into the trapped nuts. Repeat for all four spools.
 3. **Wire.** Wind your wire onto each spool, or rewind it from the old spools, and park the end in one of the rim slots.
 4. **The rod.** Slide everything onto the 8 mm rod in this order: *end spacer – spool – spacer – spool – spacer – spool – spacer – spool – end spacer*.
-5. **Wire guides.** Snap a wire guide's split clip onto each of the two outer spacers, then feed each wire up through its slot.
+5. **Wire guides.** Snap a wire guide's split clip onto each of the two outer spacers. Drive an M4 × 6 set screw into the Ø3.6 mm hole in each clip until it bites on the spacer. It cuts its own thread and locks the guide. Then feed each wire up through its slot.
 6. **Clamps.** Push the rod ends into the clamp arms. Drive an M6 set screw into the Ø5.5 mm hole at the tip of each arm. It cuts its own thread in the plastic and locks the rod. Thread the clamp screws into the bodies (the left one is left-handed), and snap a yellow pad onto each screw tip.
 7. **Mount.** Hook both clamps over the edge of the table and tighten the knobs.
 
