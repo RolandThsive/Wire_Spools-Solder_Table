@@ -8,7 +8,7 @@
 [![Blog Post](https://img.shields.io/badge/Read%20the-Blog%20Post-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://ro-h-bots.blogspot.com/2026/05/the-wire-spools-solder-table.html)
 [![Onshape](https://img.shields.io/badge/Open%20in-Onshape-0A6EB4?style=for-the-badge&logo=onshape&logoColor=white)](https://cad.onshape.com/documents/a504533fb4ec5ae81a549b42/w/660332923f6c110f703f7230/e/e29b238a75b933eb1e1c3b67?renderMode=0&uiState=6b293c64ff3e6c5eb0a68fdc)
 [![Instagram](https://img.shields.io/badge/@ro__h__bots-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ro_h_bots)
-[![MakerWorld](https://img.shields.io/badge/MakerWorld-@RolandThsive-00AE42?style=for-the-badge&logo=bambulab&logoColor=white)](https://makerworld.com/@RolandThsive)
+[![MakerWorld](https://img.shields.io/badge/Download%20on-MakerWorld-00AE42?style=for-the-badge&logo=bambulab&logoColor=white)](https://makerworld.com/en/models/3883846-wire-spool-rack-solder-table)
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg?style=flat-square)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
 
@@ -95,7 +95,9 @@ The side plates are modelled solid for simplicity. The honeycomb look comes from
 | Filament | PLA |
 | Time / weight | about 1 h 08 min and 23.6 g per plate |
 
-Print them with the counterbored side down, as oriented in the file. A Bambu 3MF project is coming soon.
+Print them with the counterbored side down, as oriented in the file.
+
+Ready-to-print Bambu Studio projects for the **A1 mini** (14 plates) and the **A2L** (3 plates) are in `CAD/Printables/` and on [MakerWorld](https://makerworld.com/en/models/3883846-wire-spool-rack-solder-table).
 
 ---
 
@@ -137,6 +139,7 @@ The side plates are modelled solid. `CAD/Step Files/Reference/WSR_Spool_Side_Pla
 Wire_Spools-Solder_Table/
 ├── CAD/
 │   ├── Printables/                         # Print-oriented, quantity in the file name
+│   │   ├── *.3mf                           # Bambu Studio projects (A1 mini, A2L)
 │   │   ├── STEP Files/
 │   │   └── STL Files/
 │   ├── Step Files/
@@ -172,7 +175,7 @@ Wire_Spools-Solder_Table/
 * **Blog Post:** [The Wire Spools (SOLDER TABLE)](https://ro-h-bots.blogspot.com/2026/05/the-wire-spools-solder-table.html)
 * **Blog:** [ro-h-bots.blogspot.com](https://ro-h-bots.blogspot.com/)
 * **Insta:** [@ro_h_bots](https://www.instagram.com/ro_h_bots)
-* **MakerWorld:** [@RolandThsive](https://makerworld.com/@RolandThsive)
+* **MakerWorld:** [Wire Spool Rack](https://makerworld.com/en/models/3883846-wire-spool-rack-solder-table) · [@RolandThsive](https://makerworld.com/@RolandThsive)
 * **Contact:** [rolandthsive@yahoo.com](mailto:rolandthsive@yahoo.com)
 
 ---
